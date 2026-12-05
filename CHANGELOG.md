@@ -7,6 +7,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 Versions match the `v`-prefixed git tags.
 
+## [0.6.5] - 2026-12-05
+
+Tracks netbird v0.84.1. The provider resources and schema are unchanged. None of the upstream API changes touch types the provider manages.
+
+### Changed
+
+- Bumped `netbird` to `v0.84.1` from `v0.83.1`. Upstream added `user_email_mapping_enabled` to account settings, `stale_grace_minutes` and `stale_grace_new_peers` to EDR integrations, `server_vnc_allowed` to peer local flags, and VNC session keys to peer temporary access. The provider manages none of these.
+- Bumped `pulumi-go-provider` to `v1.8.1` from `v1.8.0` and the Pulumi SDK to `v3.279.0` from `v3.277.0`.
+- The Go example now uses SDK `v0.6.4`.
+
 ## [0.6.4] - 2026-11-18
 
 Tracks netbird v0.83.1. The provider resources and schema are unchanged. The only upstream API change is in agent network access logs, and the provider does not manage those.
